@@ -1,4 +1,4 @@
-Player sees water with different forms moving underwater.
+Player sees water with different forms moving underwater. Timed to 90 seconds.
 Can throw out their fishing rod onto specific spot on water and whats there will bites.
 
 Player has to turn the mouse in a circular movement to reel in the fish but not too fast so the rod doesn't rip.
